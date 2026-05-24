@@ -318,7 +318,7 @@ function LogoOrb() {
     >
       <div className="absolute inset-2 rounded-[1.7rem] bg-gradient-to-br from-cyan-300/20 via-blue-500/10 to-indigo-500/20" />
       <img
-        src="/brain_icon_transparent.ico"
+        src={`${import.meta.env.BASE_URL}brain_icon_transparent.ico`}
         alt="AI tumor detection icon"
         className="relative z-10 h-16 w-16 object-contain drop-shadow-[0_0_18px_rgba(125,211,252,0.55)]"
         onError={(event) => {
