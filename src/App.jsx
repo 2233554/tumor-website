@@ -176,7 +176,7 @@ const features = [
     title: "智能识别",
     tag: "AI Detection",
     desc: "导入医学影像后，自动定位疑似肿瘤区域，并输出类别与置信度。",
-    detail: "适合用于竞赛展示：把模型能力、软件交互和结果可视化集中呈现，让评委能快速理解项目价值。",
+    detail: "操作极简，响应迅速。",
   },
   {
     icon: "fileImage",
@@ -194,9 +194,9 @@ const features = [
   },
   {
     icon: "shieldCheck",
-    title: "竞赛展示",
+    title: "安全准确",
     tag: "Competition",
-    desc: "用更完整的官网包装项目，突出项目背景、技术路线、软件效果和应用场景。",
+    desc: "模型通过严格训练，错误率极低，并且配备主动设置预测率阈值，节约时间成本。",
     detail: "比单独展示 exe 更完整：网站负责建立项目印象，软件负责展示真实功能，两者互相加分。",
   },
 ];
@@ -261,12 +261,12 @@ const faqs = [
     a: "不会。网站主要用于项目宣传、功能展示、下载引导和竞赛答辩展示。真正的模型推理仍然放在 exe 软件中完成。",
   },
   {
-    q: "为什么不用纯 HTML？",
+    q: "网站搭建为什么不用纯 HTML？",
     a: "纯 HTML 也可以做，但 React 更适合做交互效果，比如功能卡片切换、动态演示、流程展示、弹窗和后期扩展。",
   },
   {
-    q: "软件图标应该放在哪里？",
-    a: "正式项目中可以把 brain_icon_transparent.ico 放到 public 文件夹，然后在页面中使用 /brain_icon_transparent.ico 引用。",
+    q: "软件会继续更新吗？",
+    a: "目前仅为0.1.3测试版本，就目前的效果而言，显然是远远不够，正式版本也正在加紧制作。",
   },
 ];
 
@@ -824,8 +824,8 @@ export default function App() {
         <section id="features" className="mx-auto max-w-6xl px-4 py-24">
           <SectionTitle
             eyebrow="Core Interaction"
-            title="围绕竞赛汇报构建的项目成果展示"
-            desc="通过功能模块、识别流程和技术路线的集中呈现，帮助观众快速理解系统的设计思路、核心功能与应用价值。"
+            title="肿瘤类型识别"
+            desc="工作流程清晰可辨，实操简介"
           />
           <FeatureGrid />
         </section>
@@ -833,8 +833,8 @@ export default function App() {
         <section id="demo" className="mx-auto max-w-6xl px-4 py-24">
           <SectionTitle
             eyebrow="Demo Preview"
-            title="模拟肿瘤识别过程，让网站本身更有科技感"
-            desc="网站端不跑真实模型，但可以通过动画模拟扫描、检测框、置信度和样例切换，让项目展示更直观。"
+            title="模拟肿瘤识别过程，模型流程清晰可辨"
+            desc="网站端不跑真实模型，仅通过动画模拟扫描、检测框、置信度和样例切换，展示直观。"
           />
           <DetectionPreview />
         </section>
@@ -861,7 +861,7 @@ export default function App() {
                 </div>
                 <h2 className="text-3xl font-semibold text-white md:text-5xl">下载并体验桌面端识别软件</h2>
                 <p className="mt-5 text-lg leading-8 text-slate-300">
-                  这里可以放你的 TumorDetector.exe、项目说明文档、GitHub 地址或者演示视频。正式部署时，把按钮链接替换成你的真实文件地址即可。
+                  下载zip文件，解压即用，内附使用说明
                 </p>
                 <div className="mt-8 flex flex-wrap gap-3">
                   <a href="#" className="inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 font-semibold text-slate-950 transition hover:scale-[1.03]">
@@ -878,14 +878,14 @@ export default function App() {
                 <div className="mb-5 flex items-center gap-3">
                   <Icon name="eye" className="h-6 w-6 text-cyan-200" />
                   <div>
-                    <h3 className="font-semibold text-white">展示建议</h3>
-                    <p className="text-sm text-slate-400">答辩和比赛现场可这样使用</p>
+                    <h3 className="font-semibold text-white">使用简介</h3>
+                    <p className="text-sm text-slate-400">仅为简述，详情请关注REDADME文件</p>
                   </div>
                 </div>
                 <div className="space-y-3 text-sm text-slate-300">
-                  <p className="rounded-2xl bg-slate-950/50 p-4">1. 先用网站介绍项目背景和技术路线。</p>
-                  <p className="rounded-2xl bg-slate-950/50 p-4">2. 再打开 exe 演示真实识别效果。</p>
-                  <p className="rounded-2xl bg-slate-950/50 p-4">3. 最后展示部署、打包和后续优化方向。</p>
+                  <p className="rounded-2xl bg-slate-950/50 p-4">1. 解压zip文件后打开 exe 文件。</p>
+                  <p className="rounded-2xl bg-slate-950/50 p-4">2. 选择设备所用显卡或cpu。</p>
+                  <p className="rounded-2xl bg-slate-950/50 p-4">3. 选择图片路径与模型种类路径。</p>
                 </div>
               </div>
             </div>
@@ -894,9 +894,9 @@ export default function App() {
 
         <section className="mx-auto max-w-6xl px-4 py-24">
           <SectionTitle
-            eyebrow="FAQ"
-            title="一些你后面可能会问的问题"
-            desc="这些内容也可以作为官网底部说明，降低用户或评委对网站和软件关系的疑惑。"
+            eyebrow="Q@A"
+            title="一些目前所接收到的用户提问。"
+            desc="仅为部分用户，注意甄别。"
           />
           <FAQ />
         </section>
