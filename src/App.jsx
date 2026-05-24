@@ -318,7 +318,7 @@ function LogoOrb() {
     >
       <div className="absolute inset-2 rounded-[1.7rem] bg-gradient-to-br from-cyan-300/20 via-blue-500/10 to-indigo-500/20" />
       <img
-        src={`${import.meta.env.BASE_URL}brain_icon_transparent.ico`}
+        src="/brain_icon_transparent.ico"
         alt="AI tumor detection icon"
         className="relative z-10 h-16 w-16 object-contain drop-shadow-[0_0_18px_rgba(125,211,252,0.55)]"
         onError={(event) => {
@@ -499,7 +499,7 @@ function FeatureGrid() {
             <h3 className="text-3xl font-semibold text-white">{activeFeature.title}</h3>
             <p className="mt-5 text-lg leading-8 text-slate-300">{activeFeature.detail}</p>
             <div className="mt-8 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
-              <p className="mb-3 text-sm text-slate-400">展示重点</p>
+              <p className="mb-3 text-sm text-slate-400">核心优势</p>
               <div className="flex flex-wrap gap-2">
                 {["检测效果", "软件界面", "技术路线", "竞赛答辩", "项目可信度"].map((item) => (
                   <span key={item} className="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-sm text-cyan-100">
@@ -748,12 +748,12 @@ export default function App() {
             <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/10 px-4 py-2 text-sm text-cyan-100">
                 <Icon name="zap" className="h-4 w-4" />
-                  RT-DETR · PySide6 · ONNX Runtime
+                RT-DETRv4 · PySide6 · ONNX Runtime
               </div>
               <h1 className="max-w-4xl text-5xl font-semibold tracking-tight text-white md:text-7xl">
                 AI 肿瘤识别系统
                 <span className="block bg-gradient-to-r from-cyan-200 via-blue-300 to-indigo-300 bg-clip-text text-transparent">
-                  医疗科技风项目
+                  医疗科技风项目官网
                 </span>
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
@@ -824,8 +824,8 @@ export default function App() {
         <section id="features" className="mx-auto max-w-6xl px-4 py-24">
           <SectionTitle
             eyebrow="Core Interaction"
-            title="不是普通介绍页，而是可交互的项目展示"
-            desc="点击不同功能卡片，右侧会动态切换说明内容。这个部分适合在答辩时快速讲清楚软件亮点。"
+            title="围绕竞赛汇报构建的项目成果展示"
+            desc="通过功能模块、识别流程和技术路线的集中呈现，帮助观众快速理解系统的设计思路、核心功能与应用价值。"
           />
           <FeatureGrid />
         </section>
