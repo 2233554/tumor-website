@@ -748,12 +748,12 @@ export default function App() {
             <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/10 px-4 py-2 text-sm text-cyan-100">
                 <Icon name="zap" className="h-4 w-4" />
-                RT-DETRv4 · PySide6 · ONNX Runtime
+                  RT-DETR · PySide6 · ONNX Runtime
               </div>
               <h1 className="max-w-4xl text-5xl font-semibold tracking-tight text-white md:text-7xl">
                 AI 肿瘤识别系统
                 <span className="block bg-gradient-to-r from-cyan-200 via-blue-300 to-indigo-300 bg-clip-text text-transparent">
-                  医疗科技风项目官网
+                  医疗科技风项目
                 </span>
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
