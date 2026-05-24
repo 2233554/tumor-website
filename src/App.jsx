@@ -170,6 +170,15 @@ const navItems = [
   { label: "下载", id: "download" },
 ];
 
+
+// 下载链接配置：
+// 如果你的软件 zip 放在 public/downloads/TumorDetector.zip，保持这个写法即可。
+// 如果你使用 GitHub Release / 网盘直链，把这里改成完整 URL。
+const SOFTWARE_DOWNLOAD_URL = "https://github.com/2233554/rtdetr.exe/archive/refs/tags/v0.1.3.zip";
+
+// 如果暂时不想放源码链接，可以先填 "#"
+const SOURCE_CODE_URL = "https://github.com/2233554/rtdetr.exe";
+
 const features = [
   {
     icon: "scanSearch",
@@ -864,11 +873,11 @@ export default function App() {
                   下载zip文件，解压即用，内附使用说明
                 </p>
                 <div className="mt-8 flex flex-wrap gap-3">
-                  <a href="#" className="inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 font-semibold text-slate-950 transition hover:scale-[1.03]">
+                  <a href={SOFTWARE_DOWNLOAD_URL} download className="inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 font-semibold text-slate-950 transition hover:scale-[1.03]">
                     <Icon name="monitorDown" className="h-5 w-5" />
                     Windows 版下载
                   </a>
-                  <a href="#" className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-6 py-3 font-semibold text-white transition hover:bg-cyan-300/10">
+                  <a href={SOURCE_CODE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-6 py-3 font-semibold text-white transition hover:bg-cyan-300/10">
                     <Icon name="github" className="h-5 w-5" />
                     查看项目源码
                   </a>
